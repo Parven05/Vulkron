@@ -37,6 +37,13 @@ Follow the [setup guide](docs/getting-started.md) for detailed instructions.
 | [Architecture](docs/architecture.md) | Renderer components and initialization |
 | [Compute rendering](docs/compute-rendering.md) | Descriptors, dispatch, synchronization and image presentation |
 
+## Limitations
+
+- **Vulkan correctness.** The current image layouts and semaphore stage masks do not consistently match the compute-to-blit sequence. See [Compute rendering](docs/compute-rendering.md).
+- **Shader bounds.** The raymarch shader lacks a bounds check for partial workgroups.
+- **Window handling.** The fixed-size GLFW window has no swapchain recreation path for resizing or out-of-date images.
+- **Resource management.** The cleanup path passes a null allocation to VMA and omits allocator destruction. Error propagation during initialization is also incomplete.
+
 ## AI declaration
 
 The project was developed without AI assistance. AI was used only for documentation. See the [AI declaration](AI-DECLARATION.md) for details.
