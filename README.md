@@ -1,6 +1,7 @@
 # Vulkron
 
 [![AI-DECLARATION: assist](https://img.shields.io/badge/䷼%20AI--DECLARATION-assist-fef9c3?labelColor=fef9c3)](https://ai-declaration.md)
+[![Maintenance: inactive](https://img.shields.io/badge/maintenance-inactive-orange)](#project-status)
 
 A minimal Vulkan 1.3 compute renderer written in Odin. It explores GPU compute shaders, image resources and presentation through a small rendering pipeline.
 
@@ -37,6 +38,10 @@ Follow the [setup guide](docs/getting-started.md) for detailed instructions.
 | [Architecture](docs/architecture.md) | Renderer components and initialization |
 | [Compute rendering](docs/compute-rendering.md) | Descriptors, dispatch, synchronization and image presentation |
 | [Limitations](docs/limitations.md) | Known issues with resource ownership and rendering correctness |
+
+## Project status
+
+Active development and maintenance have ended. The source code and documentation remain available for learning and reference. Feel free to fork and improve the project under its license.
 
 ## AI declaration
 
