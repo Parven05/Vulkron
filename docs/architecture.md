@@ -26,7 +26,7 @@ It creates a swapchain using FIFO presentation and allocates a separate GPU-loca
 
 ## Frame lifecycle
 
-The renderer keeps two frame records. Each stores a command pool, command buffer, two semaphores and a fence. `get_current_frame()` selects one based on the frame counter.
+The renderer keeps two frame records. Each record stores a command pool, command buffer, two semaphores, and a fence. `get_current_frame()` selects one based on the frame counter.
 
 The event loop polls GLFW and invokes `draw()` each iteration. When the window closes, cleanup waits for the device to become idle and destroys rendering resources before GLFW terminates.
 

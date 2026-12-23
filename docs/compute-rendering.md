@@ -26,4 +26,4 @@ Each frame waits for its fence, acquires a swapchain image and records a command
 
 For a correct Vulkan compute-to-present flow, the storage image must be in GENERAL during compute writes, then transition to TRANSFER_SRC_OPTIMAL before the blit. The swapchain image must be in TRANSFER_DST_OPTIMAL for the blit and PRESENT_SRC_KHR for presentation. Barriers and semaphore stages also need to cover the compute and transfer operations.
 
-The current experimental renderer's transitions in `draw()` do not yet match those layouts consistently. Use the validation output when revisiting this portion of the pipeline.
+The current experimental renderer's transitions in `draw()` are not yet consistent with the layouts. Use the validation output when revisiting this part of the pipeline.

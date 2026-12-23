@@ -4,7 +4,7 @@
 
 ## Requirements
 
-The provided scripts target a Unix-style environment. Linux is a convenient starting point.
+The provided scripts are designed for a Unix-style environment. Linux is a good starting point.
 
 - Odin compiler and its GLFW and Vulkan vendor packages.
 - A GPU and driver supporting Vulkan 1.3, including synchronization2, dynamic rendering, buffer device addresses and descriptor indexing.

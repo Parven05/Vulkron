@@ -41,7 +41,7 @@ Follow the [setup guide](docs/getting-started.md) for detailed instructions.
 
 ## Project status
 
-Active development and maintenance have ended. The source code and documentation remain available for learning and reference. Feel free to fork and improve the project under its license.
+Development and maintenance of this project have ended. The source code and documentation are available for learning and reference. You can also fork the project and improve it under its license.
 
 ## AI declaration
 

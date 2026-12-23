@@ -8,7 +8,7 @@ Vulkron is an experimental renderer for learning Vulkan compute and synchronizat
 
 - [renderer.odin](../src/renderer.odin) keeps most Vulkan handles and rendering state in global variables. Initialization, frame recording and cleanup are tightly coupled.
 - Initialization procedures typically log failures and return locally, while the caller may continue initializing dependent resources.
-- Cleanup passes a null allocation to VMA when destroying the draw image, and the allocator itself is not destroyed. Keeping each resource paired with its owner and releasing it in dependency order would make cleanup safer.
+- Cleanup passes a null allocation to VMA when destroying the draw image. The allocator itself is not destroyed. Keeping each resource paired with its owner and releasing it in dependency order would make cleanup safer.
 
 ## Rendering correctness
 
