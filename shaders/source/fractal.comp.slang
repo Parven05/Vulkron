@@ -11,20 +11,15 @@ void main(uint3 dispatchThreadID: SV_DispatchThreadID)
     if (texelCoord.x >= (int)size.x || texelCoord.y >= (int)size.y)
         return;
 
-    // 1. Map pixel coordinates to the Fractal plane (-2.0 to 1.0)
-    // This centers the "bug" shape in your texture
     float2 uv = (float2(texelCoord) / float2(size)) * 3.0 - float2(2.1, 1.5);
 
     float2 z = float2(0.0, 0.0);
-    float2 c = uv; // The starting point based on pixel position
+    float2 c = uv;
     float iterations = 0.0;
     const float maxIterations = 64.0;
 
-    // 2. The Fractal Loop
-    // We check: does this point escape to infinity?
     for (float i = 0.0; i < maxIterations; i++)
     {
-        // Complex math: z = z^2 + c
         float x = (z.x * z.x - z.y * z.y) + c.x;
         float y = (2.0 * z.x * z.y) + c.y;
         z = float2(x, y);
@@ -34,14 +29,12 @@ void main(uint3 dispatchThreadID: SV_DispatchThreadID)
         iterations++;
     }
 
-    // 3. Coloring based on how long it took to "escape"
     float colorValue = iterations / maxIterations;
 
-    // Create a "Electric Blue" palette
     float3 finalColor = float3(
-        pow(colorValue, 3.0), // Red
-        pow(colorValue, 1.5), // Green
-        colorValue            // Blue
+        pow(colorValue, 3.0),
+        pow(colorValue, 1.5),
+        colorValue
     );
 
     image[texelCoord] = float4(finalColor, 1.0);
