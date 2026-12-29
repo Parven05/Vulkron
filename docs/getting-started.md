@@ -37,12 +37,3 @@ zsh -o shwordsplit build.sh src run
 ```
 
 The script finds `slangc` in PATH or the Vulkan SDK. It generates files under `shaders/compiled/`. The renderer embeds the selected SPIR-V at build time, so rebuild after changing shaders.
-
-## Troubleshooting
-
-| Symptom | Check |
-| --- | --- |
-| Missing VMA library | Build the correct library for your operating system and CPU architecture. |
-| Device selection fails | Check driver support for Vulkan 1.3 and the required features. |
-| Shader compilation fails | Verify the Slang executable and run the script from the source folder. |
-| Graphics validation errors | Read the debug log and inspect the image transitions and synchronization. |
