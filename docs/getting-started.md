@@ -45,4 +45,4 @@ The script finds `slangc` in PATH or the Vulkan SDK. It generates files under `s
 | Missing VMA library | Build the correct library for your operating system and CPU architecture. |
 | Device selection fails | Check driver support for Vulkan 1.3 and the required features. |
 | Shader compilation fails | Verify the Slang executable and run the script from the source folder. |
-| Graphics validation errors | Read the debug log and inspect the image transitions and synchronization in the [rendering guide](compute-rendering.md). |
+| Graphics validation errors | Read the debug log and inspect the image transitions and synchronization. |

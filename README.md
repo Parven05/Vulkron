@@ -1,6 +1,6 @@
 # Vulkron
 
-A Vulkan 1.3 renderer written in Odin. It uses compute shaders to draw gradients, Mandelbrot fractals, and raymarched scenes.
+I built Vulkron to learn how Vulkan compute shaders draw images in Odin. The examples cover gradients, Mandelbrot fractals, and raymarching.
 
 ![Mandelbrot fractal experiment](https://github.com/user-attachments/assets/3146f66f-57d8-4169-bc2f-d27121693e77)
 
